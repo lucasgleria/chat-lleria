@@ -341,7 +341,7 @@ def test_chat_with_cache_hit(client, mock_gemini, mock_curriculo_data, reset_rat
 def test_error_handling_gemini_api_failure(client, reset_rate_limiter):
     """Testa tratamento de erro quando a API Gemini falha."""
     # Configurar mock para simular erro
-    with patch('main.genai.GenerativeModel', side_effect=Exception("API Error")):
+    with patch('main.gemini_generate_content', side_effect=Exception("API Error")):
         data = {
             "question": "Qual sua experiência?",
             "role": "recruiter",
