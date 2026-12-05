@@ -353,3 +353,7 @@ MIT License - Veja [LICENSE](LICENSE) para detalhes.
 - [Flask](https://flask.palletsprojects.com/) - Documentação oficial
 - [Tailwind CSS](https://tailwindcss.com/docs) - Documentação oficial
 - [Google AI Studio](https://makersuite.google.com/) - Ferramenta de desenvolvimento
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
